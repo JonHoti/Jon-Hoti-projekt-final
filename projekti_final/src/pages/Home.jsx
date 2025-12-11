@@ -16,7 +16,7 @@ import { EffectCoverflow, Pagination } from 'swiper/modules';
 export default function Home() {
   
    const produktet = [
-    { id: 1, emri: "iPhone 17 Pro Max", cmimi: "1499€", foto: "https://cdn.cimri.io/image/1000x1000/apple-iphone-17-pro-max-256gb_993990715.jpg" },
+    { id: 1, emri: "iPhone 17 Pro Max", cmimi: "1699€", foto: "https://cdn.cimri.io/image/1000x1000/apple-iphone-17-pro-max-256gb_993990715.jpg" },
     { id: 2, emri: "Samsung S26 Ultra", cmimi: "1299€", foto: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ82whOTBuzd-_LYCvmHrQMztxc1gXUZ42vA&s" },
     { id: 3, emri: "PlayStation 5", cmimi: "549€", foto: "https://m.media-amazon.com/images/I/61OFeihbEZL.jpg" },
     { id: 4, emri: "Dell XPS 15", cmimi: "999.99€", foto: "https://adminapi.vertech.com.bd/storage/media/large/XPS-15-9530-c-1421.jpg" },

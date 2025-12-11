@@ -1,172 +1,196 @@
 [
   {
     "id": 1,
-    "title": "Nike Air Max",
-    "price": 120,
-    "image": "/assets/shoe1.jpg",
-    "description": "Atlete sportive të rehatshme."
+    "title": "Apple iPhone 17 Pro Max, 256GB, Cosmic Orange",
+    "price": "1,699.00 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/1cf1cbb8-76a7-47da-9529-efdba2898b79/1cf1cbb8-76a7-47da-9529-efdba2898b79.jpeg",
+    "description": "iPhone 17 Pro Max sjell ekranin e madh 6.9 inç Super Retina XDR, me ngjyra të gjalla dhe detaje të jashtëzakonshme. Ceramic Shield 2 e bën ekranin deri në tre herë më rezistent ndaj gërvishtjeve, ndërsa trupi nga alumini i lehtë dhe rezistent, me sistem ftohjeje të avancuar, siguron që pajisja të qëndrojë e fuqishme dhe e qëndrueshme edhe gjatë përdorimit intensiv.Sistemi i kamerave 48MP Pro Fusion ofron zmadhim optik deri në 8x, ndërsa kamera e përparme 18MP Center Stage përshtat automatikisht kornizën dhe sjell opsionin Dual Capture për video profesionale. Çdo foto dhe video del me cilësi premium, qoftë në portrete apo peizazhe.Çipi i ri A19 Pro me CPU dhe GPU deri në 40% më të shpejtë, i kombinuar me Neural Accelerators, siguron lojëra AAA, inteligjencë artificiale dhe multitasking pa kufij. Me bateri që zgjat deri në 39 orë video playback dhe karikim të shpejtë deri në 50% në vetëm 20 minuta, iPhone 17 Pro Max është smartphone-i më i fuqishëm dhe më i madh i Apple.",
+    "category": "iphones"
   },
   {
     "id": 2,
-    "title": "Adidas Ultraboost",
-    "price": 140,
-    "image": "/assets/shoe2.jpg",
-    "description": "Atlete premium për vrapim."
+    "title": "Apple iPhone Air, 256GB, Cloud White",
+    "price": "1,399.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/4bbf426e-09e6-4749-8ad7-202427b99c36/4bbf426e-09e6-4749-8ad7-202427b99c36.jpeg",
+    "description": "iPhone Air është modeli më i hollë i iPhone deri më sot, vetëm 5.6 mm trashësi dhe 165 gram peshë, por me një ekran të madh 6.5 inç që të zhyt në çdo përmbajtje. I rafinuar dhe tepër i lehtë, ky model sjell një përvojë të re përdorimi duke bashkuar dizajnin modern me fuqinë e çipit më të ri A19 Pro. Ky çip bën të mundur që çdo gjë të funksionojë shpejt dhe rrjedhshëm, nga lojërat me grafikë të avancuar deri tek funksionet më të mençura të përditshmërisë.Me kamerën e pasme 48MP Fusion dhe kamerën e përparme 18MP Center Stage, fotot dhe videot marrin një dimension krejt tjetër. Mund të zgjerosh fushën e shikimit me një prekje, të kalosh nga portret në peizazh pa lëvizur telefonin, dhe të përfshish automatikisht të gjithë në kornizë. Çdo selfie, portret apo video ruan detaje të pastra dhe cilësi profesionale, duke sjellë rezultate mbresëlënëse në çdo moment.Performanca e fuqishme e A19 Pro sjell CPU deri në 40% më të shpejtë dhe GPU më të avancuar ndonjëherë në një iPhone. Dizajni i brendshëm është optimizuar për bateri më të madhe, duke ofruar jetëgjatësi që zgjat gjithë ditën. iPhone Air është kombinimi i përsosur i hollësisë ekstreme, shpejtësisë së lartë dhe stilit modern, një smartphone që vendos standardin e ri në botën e teknologjisë.",
+    "category": "iphones"
   },
   {
     "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "title": "Apple iPhone 17 Pro, 256GB, Deep Blue",
+    "price": "1,499.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/eb211ca2-175b-4384-9727-5a43b23f1ef9/eb211ca2-175b-4384-9727-5a43b23f1ef9.jpeg",
+    "description": "iPhone 17 Pro është iPhone më i fuqishëm deri më sot, me dizajn inovativ në trup alumini dhe sistem të ri ftohjeje për performancë të qëndrueshme. Ekrani 6.27 inç me kënde të rrumbullakosura, i mbrojtur nga Ceramic Shield 2, është tre herë më rezistent ndaj gërvishtjeve.  Bateria ofron deri në 33 orë video playback, ndërsa me karikuesin e shpejtë arrin 50% ngarkim në vetëm 20 minuta.Sistemi i kamerave 48MP Pro Fusion sjell zmadhim optik deri në 8x, për fotografi dhe video me detaje të jashtëzakonshme. Kamera e përparme 18MP Center Stage përshtat automatikisht kornizën për selfie apo foto në grup, ndërsa funksioni Dual Capture lejon regjistrim nga dy kënde njëkohësisht.Në qendër të tij është çipi i ri A19 Pro, me CPU dhe GPU deri në 40% më të shpejtë, dhe Neural Accelerators për inteligjencë artificiale, lojëra AAA dhe përpunim grafik. iPhone 17 Pro është kombinimi perfekt i elegancës, qëndrueshmërisë dhe fuqisë së lartë.",
+    "category": "iphones"
   },
   {
     "id": 4,
-    "title": "jsbhb",
-    "price": 110,
-    "image": "/assets/shoe4.jpg",
-    "description": "Dizajn modern dhe komod."
+    "title": "Apple iPhone 17, 256GB, Lavender",
+    "price": "1,099.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/72ff4547-29c1-43c9-ad5e-83c1e94eca4d/72ff4547-29c1-43c9-ad5e-83c1e94eca4d.jpeg",
+    "description": "iPhone 17 sjell një dizajn modern dhe një ekran të ndritshëm 6.3 inç Super Retina XDR me ProMotion deri në 120Hz, që ofron ngjyra të gjalla dhe lëvizje tepër të qeta. E mbrojtur nga Ceramic Shield 2, kjo gjeneratë është tre herë më rezistente ndaj gërvishtjeve dhe më e qëndrueshme në përdorim të përditshëm.Sistemi i kamerave Dual Fusion 48MP kap detaje mbresëlënëse në çdo kusht drite, ndërsa kamera e përparme 18MP Center Stage përshtat automatikisht kornizën për selfie apo foto në grup. Funksioni Dual Capture lejon regjistrim video nga dy kënde njëkohësisht, duke e bërë krijimin e përmbajtjes më të lehtë se kurrë.Në brendësi gjendet çipi i ri A19, i cili garanton performancë të shpejtë dhe efikasitet energjie për lojëra, multitasking dhe aplikacione të avancuara. Me bateri që zgjat deri në 30 orë video playback, iPhone 17 është zgjedhja e përkryer për ata që kërkojnë fuqinë dhe elegancën e Apple në një format kompakt dhe të qëndrueshëm.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 5,
+    "title": "Apple iPhone 16 Pro Max, 256GB, Black Titanium",
+    "price": "1,699.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/aaa98ceb-3bff-4d5d-a927-ca37147937ef/aaa98ceb-3bff-4d5d-a927-ca37147937ef.jpeg",
+    "description": "iPhone 16 Pro Max përfaqëson kulmin e linjës kryesore të Apple, duke ofruar performancë të nivelit të lartë dhe një ekran të gjerë 6.9 Super Retina XDR OLED. Me një rezolucion prej 2868 × 1320 dhe mbështetje për HDR10+, ekrani është i përsosur për të shikuar përmbajtje me definicion të lartë, lojëra ose shumë detyra të përgjithshme. Ai gjithashtu përmban një ritëm rifreskimi adaptiv 120 Hz, duke ofruar pamje vizuale dhe reagim jashtëzakonisht të qetë.Celulari mundësohet nga çipi Apple A18 Pro, duke ofruar performancë dhe efikasitet të shpejtë, duke e bërë atë ideale për detyra të vështira. Karakteristikat e tij të fuqizuara nga AI përmirësojnë përvojën e përdoruesit me funksione si shkyçja me fytyrë, kërkimi i imazhit dhe tekstit dhe mjetet e shënimit. iPhone 16 Pro Max është i pajisur me një sistem kamerash të gjithanshme, duke përfshirë një kamerë kryesore të pasme 48MP, një lente telefoto 12MP me zmadhim optik 5x dhe një lente me kënd të gjerë. Ky sistem është projektuar si për fotografi në nivel profesional, ashtu edhe për regjistrim video 4K, duke siguruar pamje mahnitëse me stabilizim optik të imazhit dhe aftësi të avancuara zmadhimi.Qëndrueshmëria është një veçori kryesore e iPhone 16 Pro Max, i cili është rezistent ndaj ujit dhe pluhurit IP68, duke e bërë atë më elastik për përdorim të përditshëm. Mbështet karikimin e shpejtë wireless deri në 25 W, duke siguruar ngritje të shpejtë të energjisë dhe integron opsionet moderne të lidhjes, duke përfshirë 5G, Wi-Fi, Bluetooth 5.3 dhe NFC. Në përgjithësi, iPhone 16 Pro Max kombinon një ekran të madh, të gjallë, përpunim të fuqishëm dhe një sistem të sofistikuar kamerash, duke e bërë atë një pajisje premium për përdoruesit që kërkojnë më të mirën në teknologji dhe performancë.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 6,
+    "title": "Apple iPhone 16 Plus, 128GB, Ultramarine",
+    "price": "1,299.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/941767e2-785f-47cf-9666-ae0d94200ce1/941767e2-785f-47cf-9666-ae0d94200ce1.jpeg",
+    "description": "iPhone 16 Plus sjell një ekran më të madh dhe veçori të fuqishme, duke e bërë atë një zgjedhje të shkëlqyer për përdoruesit që preferojnë një ekran më të madh. Ai përmban një ekran 6.7 Super Retina XDR OLED me një rezolucion prej 2796 × 1290, duke ofruar ngjyra të gjalla, mbështetje HDR10+ dhe shpejtësi rifreskimi 60 Hz për një përvojë më të butë të përdoruesit. Me një ndriçim maksimal prej 2000 nits, ekrani mbetet i qartë edhe në mjedise të ndritshme.I mundësuar nga çipi Apple A18 Bionic, iPhone 16 Plus ofron performancë të nivelit më të lartë në detyra të ndryshme, nga lojërat deri tek multitasking, duke siguruar efikasitet dhe shpejtësi. Celulari përfshin gjithashtu aftësi të përmirësuara të kamerës, me një kamerë kryesore 48MP me kënd të gjerë dhe një lente ultra të gjerë 12MP. Konfigurimi i kamerës mbështet regjistrimin e videove 4K Ultra HD dhe ofron zmadhim optik deri në 2x, së bashku me veçori si stabilizimi optik i imazhit dhe Shkyçja me fytyrë për komoditet të shtuar.Me një vlerësim IP68 rezistent ndaj ujit, iPhone 16 Plus është ndërtuar për t'i bërë ballë kushteve sfiduese. Celulari mbështet karikim të shpejtë wireless deri në 25 W dhe është i pajtueshëm me 5G, Wi-Fi, Bluetooth 5.3 dhe standarde të tjera moderne të komunikimit. Dizajni i tij është i rrumbullakosur nga sensorë të avancuar, duke përfshirë një gjiroskop, përshpejtues dhe sensor drite, duke siguruar integrim të qetë me funksionalitetet e pajisjes.Në përgjithësi, iPhone 16 Plus është një celular premium i krijuar për përdoruesit që vlerësojnë performancën, një ekran më të madh dhe veçori të avancuara të kamerës pa kompromentuar qëndrueshmërinë dhe efikasitetin.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 7,
+    "title": "Apple iPhone 16, 128GB, Teal",
+    "price": "999.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/810df0ef-b4bf-41f8-8497-c5ed6fdef801/810df0ef-b4bf-41f8-8497-c5ed6fdef801.jpeg",
+    "description": "iPhone 16 përfaqëson gjeneratën e ardhshme të teknologjisë së celularëve të mençur Apple, duke ofruar një pajisje të hijshme dhe të fuqishme të mbushur me veçori inovative. Me një ekran 6.1 Super Retina XDR OLED, ai ofron pamje mahnitëse me mbështetje HDR 10+ dhe një shpejtësi rifreskimi 60 Hz, duke siguruar performancë të qetë dhe ngjyra të gjalla. Me një ndriçim deri në 2000 nits, ekrani mbetet i pastër edhe në kushte të jashtme të ndritshme, duke e bërë atë ideal për mjedise të ndryshme ndriçimi.I pajisur me çipin e avancuar A18 Bionic, iPhone 16 ofron performancë dhe efikasitet me shpejtësi të lartë, duke u kujdesur si për përdoruesit e rastësishëm, ashtu edhe për ata që kërkojnë aftësi të rënda për të kryer shumë detyra ose lojëra. Funksionalitetet e tij të fuqizuara nga AI përmirësojnë më tej përvojën e përdoruesit, duke mundësuar veçori si redaktimi i fotografive në kohë reale, kërkimi i imazhit/tekstit dhe përkthimi i njëkohshëm.Për entuziastët e fotografisë, iPhone 16 ofron një sistem të gjithanshëm të kamerës së pasme me lente të dyfishta, duke përfshirë një lente me kënd të gjerë 48 MP dhe një lente ultra të gjerë 12 MP. Përmirësuar nga stabilizimi optik i imazhit dhe zmadhimi optik deri në 2x, kamera kap foto dhe video të detajuara dhe me cilësi të lartë. Aftësitë video përfshijnë regjistrimin 4K Ultra HD me shpejtësi të ndryshme kuadri, duke mbështetur videografinë kinematografike dhe të rastësishmePajisja është ndërtuar duke pasur parasysh qëndrueshmërinë, duke shfaqur një vlerësim IP68 për rezistencën ndaj ujit dhe pluhurit, duke e bërë atë të besueshëm në një sërë mjedisesh. Mbështet karikimin e shpejtë dhe wireless deri në 15 W, duke siguruar menagjim të përshtatshëm të energjisë. Me një mori sensorë të avancuar dhe opsione lidhjeje, duke përfshirë 5G, Wi-Fi 6, NFC dhe Bluetooth 5.3, iPhone 16 është krijuar për t'i mbajtur përdoruesit të lidhur pa probleme.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 8,
+    "title": "Apple iPad Pro (M4), 13, Wi-Fi, 256GB, Standard Glass, Silver",
+    "price": "1,649.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/4c99110b-f8a2-4316-a808-b998c81051d7/4c99110b-f8a2-4316-a808-b998c81051d7.jpeg",
+    "description": "iPad Pro i ri ka performancë mahnitëse në një dizajn tepër të hollë, të lehtë dhe të lëvizshëm. Shtyni kufijtë e asaj që është e mundur me këtë model super portativ—produkti më i hollë që Apple ka krijuar ndonjëherë. Ekrani i ri Ultra Retina XDR përdor teknologjinë revolucionare OLED tandem, e cila sjell shkëlqim ekstrem dhe kontrast jashtëzakonisht të saktë. Falë teknologjive të avancuara si ProMotion dhe True Tone, ky ekran ofron një përvojë vizuale të lë pa frymë. Për punë që kërkon saktësi të lartë ngjyrash, disponohet gjithashtu një modalitet referimi, i cili lejon besnikëri maksimale.Zbuloni çipin e gjeneratës së ardhshme nga Apple që ofron performancë mahnitëse edhe tek iPad Pro ultra i hollë dhe i lehtë. Motori i tij krejtësisht i ri i ekranit siguron saktësi, ngjyra dhe shkëlqim të shkëlqyeshëm. Të pajisura me përshpejtim harduerik për gjurmimin e rrezeve, GPU-të e fuqishme revolucionarizojnë botën e grafikës. Falë Neural Engine, iPad Pro me çipin M4 bëhet një lojtar i fortë në fushën e inteligjencës artificiale, pavarësisht lehtësisë së tij.iPadOS është krijuar për të ndihmuar përdoruesit të menaxhojnë edhe flukset komplekse të punës. Ky sistem e bën të lehtë dhe të përshtatshëm kryerjen e aktiviteteve tuaja të preferuara. Kjo ju lejon të punoni me aplikacione profesionale, të luani lojëra me performancë të lartë dhe të përfshiheni në projekte krijuese të çdo shkalle. Të gjitha në një mjedis intuitiv të krijuar nga themeli për kontrollin me prekje.Filmoni, modifikoni dhe shpërndani përmbajtje në një pajisje, e cila është e pajisur me një sistem fotografik profesional duke përfshirë një skaner LiDAR, mikrofona me cilësi studioje dhe katër altoparlantë. Regjistroni video në 4K ProRes, trajtoni video thirrjet më komode me kamerën e re të peizazhit të përparmë dhe lërini dokumentet tuaja të përmirësohen me inteligjencë artificiale gjatë skanimit.Opsionet profesionale të lidhjes i japin iPad Pro një dimension krejtësisht të ri të shkathtësisë. Duke përdorur Thunderbolt, është e mundur të lidhni një monitor të jashtëm me rezolucion deri në 6K dhe pajisje ruajtëse me kapacitet të lartë. Falë mbështetjes së rrjeteve jashtëzakonisht të shpejta Wi‑Fi 6E, përdoruesi do të qëndrojë në kontakt kudo që të jetë e nevojshme.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 9,
+    "title": "Apple iPad Pro (M4), 11, Wi-Fi, 256GB, Standard Glass, Space Black",
+    "price": "1,169.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/5a9e36ed-4bae-45f1-ad0e-2169d9e07198/5a9e36ed-4bae-45f1-ad0e-2169d9e07198.jpeg",
+    "description": "iPad Pro i ri ka performancë mahnitëse në një dizajn tepër të hollë, të lehtë dhe të lëvizshëm. Shtyni kufijtë e asaj që është e mundur me këtë model super portativ—produkti më i hollë që Apple ka krijuar ndonjëherë. Ekrani i ri Ultra Retina XDR përdor teknologjinë revolucionare OLED tandem, e cila sjell shkëlqim ekstrem dhe kontrast jashtëzakonisht të saktë. Falë teknologjive të avancuara si ProMotion dhe True Tone, ky ekran ofron një përvojë vizuale të lë pa frymë. Për punë që kërkon saktësi të lartë ngjyrash, disponohet gjithashtu një modalitet referimi, i cili lejon besnikëri maksimale.Zbuloni çipin e gjeneratës së ardhshme nga Apple që ofron performancë mahnitëse edhe tek iPad Pro ultra i hollë dhe i lehtë. Motori i tij krejtësisht i ri i ekranit siguron saktësi, ngjyra dhe shkëlqim të shkëlqyeshëm. Të pajisura me përshpejtim harduerik për gjurmimin e rrezeve, GPU-të e fuqishme revolucionarizojnë botën e grafikës. Falë Neural Engine, iPad Pro me çipin M4 bëhet një lojtar i fortë në fushën e inteligjencës artificiale, pavarësisht lehtësisë së tij.iPadOS është krijuar për të ndihmuar përdoruesit të menaxhojnë edhe flukset komplekse të punës. Ky sistem e bën të lehtë dhe të përshtatshëm kryerjen e aktiviteteve tuaja të preferuara. Kjo ju lejon të punoni me aplikacione profesionale, të luani lojëra me performancë të lartë dhe të përfshiheni në projekte krijuese të çdo shkalle. Të gjitha në një mjedis intuitiv të krijuar nga themeli për kontrollin me prekje.Filmoni, modifikoni dhe shpërndani përmbajtje në një pajisje, e cila është e pajisur me një sistem fotografik profesional duke përfshirë një skaner LiDAR, mikrofona me cilësi studioje dhe katër altoparlantë. Regjistroni video në 4K ProRes, trajtoni video thirrjet më komode me kamerën e re të peizazhit të përparmë dhe lërini dokumentet tuaja të përmirësohen me inteligjencë artificiale gjatë skanimit.Opsionet profesionale të lidhjes i japin iPad Pro një dimension krejtësisht të ri të shkathtësisë. Duke përdorur Thunderbolt, është e mundur të lidhni një monitor të jashtëm me rezolucion deri në 6K dhe pajisje ruajtëse me kapacitet të lartë. Falë mbështetjes së rrjeteve jashtëzakonisht të shpejta Wi‑Fi 6E, përdoruesi do të qëndrojë në kontakt kudo që të jetë e nevojshme.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 10,
+    "title": "Apple iPad (A16), 11, Wi-Fi, 128GB, Blue",
+    "price": "409.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/a916a7a2-1d09-4ba8-80e9-c6d638223b9d/a916a7a2-1d09-4ba8-80e9-c6d638223b9d.jpeg",
+    "description": "iPad (A16) është krijuar për të sjellë në jetë idetë tuaja, pavarësisht nëse jeni duke punuar, duke krijuar ose duke u çlodhur. Ekrani i tij mahnitës 11 inç Liquid Retina jep ngjyra të gjalla dhe detaje të mprehta, duke e bërë gjithçka nga vizatimi deri te shikimi i filmave një përvojë më zhytëse. Mundësuar nga çipi A16 i shpejtë rrufe, ai siguron kryerjen e pandërprerë të shumë detyrave, performancë të qetë të aplikacioneve dhe jetëgjatësi gjithëditore të baterisë për të vazhduar me rrjedhën e punës dhe argëtimin tuaj. Kamera e pasme 12 MP ju lejon të kapni foto të mprehta dhe video me cilësi të lartë, ndërsa kamera e përparme e aktivizuar me skenën qendrore ju mban automatikisht në kuadër gjatë telefonatave video, duke i bërë takimet dhe bisedat të ndjehen më të natyrshme. Me mikrofona të integruar me cilësi të lartë dhe altoparlantë stereo, iPad është i përsosur për regjistrimin, modifikimin dhe ndarjen e projekteve tuaja pa mundim.Shprehni kreativitetin tuaj me Apple Pencil, ideal për skicim, shënime ose për të marrë shënime me saktësi. Çiftoje atë me Folion e tastierës Magjike për një përvojë të rehatshme shkrimi dhe navigim të lehtë. Qëndroni produktiv me iPadOS, i krijuar për bashkëpunim të qetë, navigim intuitiv dhe akses në një përzgjedhje të madhe aplikacionesh të fuqishme. Pavarësisht nëse jeni duke punuar në një prezantim, duke redaktuar video, duke luajtur lojëra intensive grafike ose duke eksploruar mjete të reja krijuese, iPad përshtatet me nevojat tuaja. I lehtë, i qëndrueshëm dhe pafundësisht i aftë, është shoqëruesi i përsosur për punë, kreativitet dhe argëtim – kudo që të shkoni.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 11,
+    "title": "Apple Watch Series 11 GPS 46mm Jet Black Aluminium Case with Black Sport Band, M/L",
+    "price": "529.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/fc454045-5c11-4130-9775-5a1c6b14535d/fc454045-5c11-4130-9775-5a1c6b14535d.jpeg",
+    "description": "Apple Watch Series 11 është ora inteligjente më e fundit nga Apple, e krijuar për t'u bërë shoku juaj i besueshëm në gjurmimin e shëndetit, aktivitetit dhe sigurisë. Ajo përvetëson çipin S10 me procesor të dyfishtë 64-bit dhe motor Neural me katër bërthama, të cilat përmirësojnë performancën dhe shpejtësinë e funksionimit. Ekrani Always-On Retina është i ndërtuar me teknologjinë LTPO3, duke ofruar ndriçim të lartë dhe efikasitet energjetik.Në aspektin shëndetësor, ora përfshin sensorë për matjen e ritmit të zemrës (optik dhe elektrik), niveleve të oksigjenit në gjak, temperaturës së kyçit dhe funksione si aplikacionet ECG, Blood Oxygen, Sleep Score, paralajmërime për hipertension, apnea gjatë gjumit dhe rhythm-e të çrregullta të zemrës. Pala mbetet e informuar dhe e lidhur me botën përreth përmes mbështetjes për 5G celular, GPS, Wi-Fi dhe Bluetooth 5.3.Apple Watch Series 11 është gjithashtu e dizajnuar për t’u duruar ndaj sfidave të përditshme: rezistencë ndaj ujit 50 metra dhe mbrojtje nga pluhuri me certifikim IP6X. Bateria zgjat deri në 24 orë përdorim të zakonshëm dhe deri në 38 orë në Low-Power Mode, me mundësi karikimi të shpejtë që arrin deri në 80% kapacitet në rreth 30 minuta. Ora vjen me sisteme sigurie si Emergency SOS, Fall Detection dhe Crash Detection për mbrojtje ekstra në situata kritike.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 12,
+    "title": "Apple Watch Ultra2 Cellular, 49mm, Black Titanium Case with Dark Green Alpine Loop, S",
+    "price": "999.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/117c5826-d997-49f6-a4fe-63c939da5010/117c5826-d997-49f6-a4fe-63c939da5010.jpeg",
+    "description": "Apple Watch Ultra 2 ofron një përvojë të jashtëzakonshme për ata që kërkojnë ora ideale për sporte dhe aventurë. Ky model 49 mm është projektuar si për qëndrueshmëri të fortë ashtu edhe për stil të rafinuar. Procesi i shpërthimit të personalizuar dhe veshja e karbonit në formë diamanti e bëjnë atë rezistent ndaj gërvishtjeve dhe të qëndrueshme, ndërsa kristali i pasmë me zirkoni të errët përmirëson pamjen e tij të hijshme.Me watchOS 11, Ultra 2 prezanton veçori të avancuara duke përfshirë njoftimet e apnesë së gjumit, të cilat përdorin përshpejtuesin për të monitoruar dhe analizuar shqetësimet e frymëmarrjes, duke identifikuar potencialisht shenjat e apnesë së gjumit. Aplikacioni i ri Vitals ofron matje gjithëpërfshirëse të shëndetit gjatë natës, ndërsa aplikacioni Tides ofron shtatë ditë parashikime të baticës, thelbësore për aktivitetet ujore.Ultra 2 krenohet me ekranin më të ndritshëm të Apple ndonjëherë me 3000 nit, duke ofruar qartësi të pashembullt për të gjitha kushtet e jashtme. GPS-i i tij preciz me frekuencë të dyfishtë siguron gjurmimin më të saktë të vendndodhjes të disponueshme në një orë sportive, duke përmirësuar matjet e performancës në një sërë aktivitetesh. Jetëgjatësia e baterisë zgjat deri në 36 orë me përdorim të rregullt dhe deri në 72 orë në Low Power Mode.Opsionet e reja të personalizimit për butonin Action i lejojnë përdoruesit të kalojnë shpejt midis veçorive të ndryshme, si Stopwatch, Backtrack dhe Shazam. Riprodhimi i audios përmes altoparlantëve të integruar u ofron përdoruesve lehtësinë e transmetimit të muzikës dhe përmbajtjeve të tjera direkt nga ora. Me dizajnin e tij të fortë të titanit, ekranin e ndritshëm dhe veçoritë gjithëpërfshirëse të shëndetit dhe fitnesit, Apple Watch Ultra 2 është shoqëruesi i përsosur për atletët, aventurierët dhe këdo që kërkon një orë inteligjente të gjithanshme dhe të qëndrueshme.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 13,
+    "title": "Apple AirPods 4 (USB-C) with Active Noise Cancellation",
+    "price": "239.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/ea93c59d-557b-4942-b165-b5421e6fcdc2/ea93c59d-557b-4942-b165-b5421e6fcdc2.jpeg",
+    "description": "Ridizajnuar për përshtatje të jashtëzakonshme dhe performancë audio — dhe disponohet me modalitetin e anulimit të zhurmës aktive, audio adaptive dhe transparencës për herë të parë në këtë dizajn. Çipi i fuqishëm H2 ofron telefonata më të qarta me Voice Isolation, magjinë e Conversation Awareness dhe një mënyrë të re pa duar për të bashkëvepruar me Siri. Spatial Audio e personalizuar me vende dinamike të gjurmimit të kokës tingëllojnë përreth jush. Vlerësuar me IP54 rezistent ndaj pluhurit, djersës dhe ujit. Karikimi USB-C dhe deri në 30 orë kohë dëgjimi duke përdorur kutinë. Kutia e karikimit përfshin një altoparlant të integruar për Find My për t'ju ndihmuar të gjeni vendndodhjen e AirPods 4.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 14,
+    "title": "Apple AirPods Pro3 with MagSafe Case (USB-C)",
+    "price": "299.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/f8735e4f-8cfb-4a90-b94f-a7ea6cab969f/f8735e4f-8cfb-4a90-b94f-a7ea6cab969f.jpeg",
+    "description": "Përjetoni tingull të pastër dhe të fuqishëm me degjueset AirPods Pro 3, të cilat ofrojnë anulim aktiv të zhurmës për një përvojë të fokusuar dëgjimi. Sensori i integruar i pulsit ju ndihmon të monitoroni aktivitetin fizik dhe kaloritë e djegura gjatë stërvitjeve. Funksioni Hearing Aid me Conversation Boost automatik përmirëson bisedat, duke bërë çdo bisedë më të qartë.Me performancë akustike të përmirësuar dhe formë të riprojektuar për një mbajtje të sigurt, AirPods Pro 3 ofrojnë deri në 8 orë dëgjim me një karikim të vetëm. Të parat degjuese AirPods me certifikatë IP57, rezistente ndaj pluhurit, djersës dhe ujit.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 15,
+    "title": "Apple AirPods Pro 2 me MagSafe Case (USB-C)",
+    "price": "299.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/e332a60f-2fa1-475e-8b22-ab99d2770189/e332a60f-2fa1-475e-8b22-ab99d2770189.jpeg",
+    "description": "Dëgjuese me nivelit të lartë të riprodhimit të muzikës dhe thirrjeve, të cilat ofrojnë shtypje aktive edhe më efektive të zhurmës së ambientit. Modaliteti i transmetimit ju lejon të dëgjoni botën përreth jush. Apple AirPods Pro 2023 (gjenerata e dytë) vijnë gjithashtu me një veçori të re që është zëri adaptiv, i cili përshtat filtrin e zhurmës me mjedisin tuaj.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 16,
+    "title": "Apple AirPods Max, Midnight",
+    "price": "669.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/f6f8cc16-366a-4e80-9d2d-084e5154040c/f6f8cc16-366a-4e80-9d2d-084e5154040c.jpeg",
+    "description": "Apple AirPods Max (USB-C) ofrojnë një përvojë dëgjimi të nivelit të lartë, të mbushur me veçori të avancuara audio për një përvojë superiore të zërit. Çdo drejtues i krijuar me porosi prodhon shtrembërim jashtëzakonisht të ulët në të gjitha frekuencat e dëgjimit, duke siguruar qartësi dhe saktësi të jashtëzakonshme në çdo notë. Spatial Audio e personalizuar me gjurmimin dinamik të kokës krijon një përvojë tingulli si teatri, ideale për filma, TV dhe lojëra. Kjo arrihet përmes gjiroskopëve dhe përshpejtuesve të integruar që ankorojnë tingullin në iPhone, iPad, Mac ose Apple TV tuaj.Adaptive EQ rregullon tingullin në kohë reale, duke e përshtatur atë me përshtatjen dhe vulën unike të jastëkëve të veshit, ndërsa Anulimi aktiv i Zhurmës në nivel Pro (ANC) anulon deri në dy herë më shumë zhurmë të jashtme, duke ofruar audio zhytëse me kontroll të saktë mbi atë që ju dëgjoni ose bllokoni. Modaliteti i transparencës ju lejon të kaloni lehtësisht midis zhytjes dhe ndërgjegjësimit, duke e bërë atë të përshtatshëm për ndërveprimet në botën reale.Komoditeti është në krye, pasi dizajni ofron një përshtatje pa kompromis me një mbyllje akustike që përshtatet me forma të ndryshme të kokës. Veçoritë shtesë përfshijnë Ndërrimin automatik ndërmjet pajisjeve, zbulimin në kokë për të ndërprerë ose rifilluar audion kur i ndizni ose çaktivizoni ato, si dhe Audio Sharing, e cila ju lejon të lidheni me lehtësi me AirPods të tjerë. Plus, Siri është gjithmonë i gatshëm për të lexuar njoftimet, për të menagjuar detyrat dhe për të ndihmuar me kërkesat e përditshme.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 17,
+    "title": "Apple MacBook Air, 15.3, M4 10-core, 16GB, 256GB SSD, 10-core GPU, Sky Blue",
+    "price": "1,499.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/34fa1c79-aa43-4eed-8ffb-50133299f7ba/34fa1c79-aa43-4eed-8ffb-50133299f7ba.jpeg",
+    "description": "MacBook Air me çipin M4 është projektuar për transportueshmëri maksimale dhe performancë të fuqishme. Me një ekran 15.3, ai ofron edhe më shumë hapësirë ​​ekrani për punë dhe argëtim. Pavarësisht nëse krijoni art digjital, kryeni shumë detyra ose transmetoni, ai ofron shpejtësi dhe efikasitet të jashtëzakonshëm, duke e bërë çdo detyrë të lehtë. Me një jetëgjatësi të baterisë gjatë gjithë ditës deri në 18 orë, mund të qëndroni produktiv nga mëngjesi në mbrëmje pa pasur nevojë të rikarikoni. Përjetoni shkëlqimin e ekranit Liquid Retina, i cili sjell ngjyra të gjalla dhe detaje të mprehta për gjithçka që shihni. Kamera qendrore 12MP, grupi me tre mikrofona dhe sistemi i tingullit rrethues me cilësi të lartë sigurojnë që gjithmonë të dukeni dhe të tingëlloni më së miri në video thirrje dhe regjistrime.Me integrimin e pandërprerë midis Mac dhe iPhone, veçoritë si Universal Clipboard, Messages dhe skanimi i dokumenteve e bëjnë kalimin midis pajisjeve të lehtë. MacBook Air gjithashtu mbështet deri në dy ekrane të jashtme, duke ju dhënë fleksibilitetin për të zgjeruar hapësirën tuaj të punës. I projektuar me Inteligjence të avancuar të Apple, çipi M4 fuqizon veçoritë e drejtuara nga AI, duke rritur performancën dhe personalizimin duke ruajtur privatësinë. Touch ID shton një shtresë shtesë sigurie, duke ju lejuar të zhbllokoni Mac-in tuaj dhe të bëni blerje të sigurta vetëm me një prekje. MacBook Air është gjithashtu i bërë me materiale të ricikluara dhe është miqësor ndaj mjedisit. I pajisur me karikimin MagSafe, dy porte Thunderbolt 4 dhe një fole kufjesh, MacBook Air ofron lidhje të gjithanshme për të gjitha nevojat tuaja. Mbulesa e saj e qëndrueshme prej alumini siguron jetëgjatësi dhe besueshmëri. Zgjidhni MacBook Air të ri dhe përjetoni kombinimin e përsosur të fuqisë, efikasitetit dhe transportueshmërisë.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 18,
+    "title": "Apple MacBook Pro 14, M4 10‑core, 24GB, 1TB SSD, 10‑core GPU, Space Black",
+    "price": "2,349.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/c70fdec7-ed82-4665-bb92-a989c75b8a28/c70fdec7-ed82-4665-bb92-a989c75b8a28.jpeg",
+    "description": "Apple MacBook Pro M4 është krijuar për profesionistë që kanë nevojë për performancë të fuqishme dhe të besueshme për detyra të vështira. Mundësuar nga çipi më i fundit M4 i Apple, ky laptop ofron shpejtësi dhe efikasitet të jashtëzakonshëm, duke ju lejuar të përballoni flukse pune intensive si redaktimi i videos, interpretimi 3D dhe Zhvillimi i softuerit me lehtësi Ekrani i tij mahnitës 14-inç Liquid Retina XDR ofron kontrast ultra të lartë, ngjyra të gjalla dhe pamje të lëmuara me teknologjinë ProMotion, duke mbështetur shpejtësinë e rifreskimit deri në 120 Hz dhe diapazonin e lartë dinamik (HDR) për qartësi dhe detaje të patëmetë.MacBook Pro 14 M4 gjithashtu krenohet me një jetëgjatësi më të gjatë të baterisë, duke ju siguruar që mund të punoni në lëvizje pa ndërprerje. Dizajni i tij i avancuar termik ruan performancën maksimale, ndërsa altoparlantët me cilësi në studio dhe një mikrofon me cilësi të lartë përmirësojnë përvojën tuaj të medias dhe sigurojnë zë të qartë regjistrim Duke kombinuar transportueshmëri të hijshme me fuqi të pakrahasueshme, Apple MacBook Pro M4 është zgjedhja më e mirë për ata që kërkojnë performancë të avancuar në një pajisje kompakte dhe të gjithanshme.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 19,
+    "title": "Apple MacBook Air 13.6, M2 8-core, 16GB, 256GB, 8-core GPU, Starlight",
+    "price": "1,199.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/90a15d3d-3681-4e4c-9550-fc3beb76f911/90a15d3d-3681-4e4c-9550-fc3beb76f911.jpeg",
+    "description": "MacBook Air 13 (M2) është më i hollë, më i lehtë dhe ende ka qëndrueshmëri të madhe dhe funksionim krejtësisht të qetë. Ka katër altoparlantë në trup që mund të ofrojnë tingull të pasur stereo si dhe mbështetje për tingullin rrethues kur luani muzikë ose video në formatin Dolby Atmos. Ju gjithashtu do të jeni të kënaqur me daljen 3.5 mm me aftësinë për të ushqyer kufjet me një rezistencë më të lartë, dhe veçoria e re është mbështetja për tingullin rrethues në gjeneratën e tretë AirPods, AirPods Pro dhe Max. Një kamerë FaceTime HD 1080p me ndjeshmëri më të mirë ndaj dritës së ulët dhe një grup i avancuar me tre mikrofona me algoritme inteligjente të ndjeshmërisë së zërit ju ofrojnë thirrje video me cilësi të lartë, në mënyrë që të kuptoheni mirë gjatë telefonatave. Baza e këtij versioni të veçantë të Apple MacBook Air 13 (M2) është një procesor Apple M2 me 8 bërthama me një GPU me 8 bërthama dhe një Neural Engine me 16 bërthama. Procesori përfshin gjithashtu 16 GB memorie operative. Ekrani 13.6 Liquid Retina IPS me një rezolucion prej 2560 × 1664 piksele. Një disk 256 GB SSD është përgatitur për të dhënat e përdoruesit. Laptopi është gjithashtu i pajisur me teknologji wireless Wi-Fi ax dhe Bluetooth 5.0, një palë ndërfaqe Thunderbolt / USB 4, një lexues i gjurmëve të gishtërinjëve Touch ID, një kamerë praktike FaceTime HD 1080p, një lidhës audio 3.5 mm dhe një port energjie MagSafe 3. Laptopi përdor macOS si një sistem operativ.",
+    "category": "iphones"
   },
   
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 20,
+    "title": "Apple TV 4K, WiFi, 64GB (2022)",
+    "price": "187.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/d26d999f-0e60-4166-92eb-5a2d003d85f6/d26d999f-0e60-4166-92eb-5a2d003d85f6.jpeg",
+    "description": "Apple TV 4K i ri është një pajisje që bashkon veçoritë më të mira nga bota e televizionit, pajisjeve dhe shërbimeve Apple. Është një përvojë e fuqishme që do të ndryshojë mënyrën se si mendoni për argëtimin në shtëpi. Apple TV i përditësuar tani përdor çipin A15 Bionic, ka mbështetje HDR10+, memorie të brendshme të dyfishtë dhe një telekomandë Siri me një ndërfaqe USB-C. Kablloja e karikimit USB-C dhe kablloja HDMI shiten veçmas!",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 21,
+    "title": "Apple Pencil (2nd Generation) (2025)",
+    "price": "169.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/7a4959f6-a46b-4532-88f4-52f5d04cd303/7a4959f6-a46b-4532-88f4-52f5d04cd303.jpeg",
+    "description": "Apple Pencil (gjenerata e dytë) është mjeti ideal për shënime, vizatime dhe krijimtari digjitale me precizion profesional. Ai ofron reagim të menjëhershëm, ndjeshmëri ndaj presionit dhe pjerrësisë, si dhe funksionin “double-tap” për të kaluar shpejt mes mjeteve të ndryshme. Karikohet dhe fiksohet në mënyrë magnetike direkt në iPad, duke e bërë përdorimin praktik dhe të thjeshtë. Me dizajn elegant, peshë të lehtë dhe dimensione kompakte, është i përshtatshëm për përdorim të përditshëm dhe për përvoja krijuese. Apple Pencil (gjenerata e dytë) është plotësisht i përputhshëm me modelet më të fundit të iPad Pro, iPad Air dhe iPad mini që mbështesin këtë version.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 22,
+    "title": "Apple Magic Keyboard (2024), International English",
+    "price": "139.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/7d00d392-a4d7-4adf-9679-0152bae973db/7d00d392-a4d7-4adf-9679-0152bae973db.webp?width=400",
+    "description": "Magic Keyboard ofron një përvojë jashtëzakonisht të rehatshme dhe të saktë të shtypjes për Mac dhe Apple Vision Pro. Është gjithashtu pa kabllo dhe e rikarikueshme, me një bateri të brendshme tepër jetëgjatë që do të fuqizojë tastierën tuaj për rreth një muaj ose më shumë ndërmjet karikimeve. Çiftohet automatikisht me Mac-in tuaj, kështu që mund të filloni punën menjëherë.Ajo përmban një portë USB-C dhe përfshin një kabllo karikimi të endur USB-C që ju lejon të çiftoni dhe karikoni duke u lidhur me një portë USB-C në Mac tuaj, në mënyrë që të mund të karikoni të gjitha pajisjet tuaja të preferuara vetëm me një kabllo të vetme.",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 23,
+    "title": "Apple AirTag (1 Pack)",
+    "price": "44.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/853ce231-13e1-4602-b45e-01f8f483fe83/853ce231-13e1-4602-b45e-01f8f483fe83.jpeg",
+    "description": "Lokalizues i zgjuar. i cili ju mundëson gjetjen e lehtë të sendeve të humbura në Find My. Loss Mode. Teknologjia NFC, Bluetooth. Bateritë që zgjasin më shumë se 1 vit, njoftimi për nevojën e zëvendësimit. Dizajn i papërshkueshëm nga uji me certifikim IP67. Bashkangjitet në çelësa, çanta të dorës, çantave dhe gjërave të tjera me një varëse (shitet veçmas).",
+    "category": "iphones"
   },
   {
-    "id": 3,
-    "title": "Puma RS-X",
-    "price": 110,
-    "image": "/assets/shoe3.jpg",
-    "description": "Dizajn modern dhe komod."
+    "id": 24,
+    "title": "Apple 20W USB-C Power Adapter",
+    "price": "29.50 €",
+    "image": "https://iqq6kf0xmf.gjirafa.net/images/cae633d3-0604-45e1-9de9-7e8cf8d40121/cae633d3-0604-45e1-9de9-7e8cf8d40121.webp?width=400",
+    "description": "Ky është një karikues i fuqishëm 20W, i cili përdoret për karikim të shpejtë dhe efikas në shtëpi, në zyrë dhe gjatë lëvizjes. Është i pajtueshëm me çdo pajisje USB-C, por për një performancë optimale të karikimit, Apple rekomandon përdorimin e tij me iPad Pro 11'' ose iPad Pro 12,9'' (gjenerata e tretë). Ai gjithashtu mbështet karikimin e shpejtë të iPhone 8.",
+    "category": "iphones"
   }
   
 
